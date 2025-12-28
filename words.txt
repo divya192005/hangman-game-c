@@ -1,0 +1,47 @@
+LOGIN | Authentication | Used to access a system | Login allows users to access a system using credentials.
+LOGOUT | Authentication | Used to exit a system | Logout safely ends a user session.
+PASSWORD | Security | Used for authentication | A password is a secret string used for verification.
+USERNAME | Authentication | Identifies a user | A username uniquely identifies a system user.
+DATABASE | Technology | Stores data | A database stores structured information.
+SERVER | Networking | Provides services | A server responds to client requests.
+CLIENT | Networking | Requests services | A client sends requests to a server.
+COMPILER | Programming | Converts code | A compiler translates source code to machine code.
+INTERPRETER | Programming | Executes line by line | An interpreter runs code step by step.
+VARIABLE | Programming | Stores data | A variable holds a value in memory.
+FUNCTION | Programming | Reusable block | A function performs a specific task.
+ARRAY | Data Structure | Collection of items | An array stores multiple values of same type.
+POINTER | Programming | Stores address | A pointer stores the memory address of another variable.
+STRUCTURE | Programming | Groups data | A structure combines different data types.
+LOOP | Programming | Repeats code | A loop executes code multiple times.
+IFELSE | Programming Logic | Decision making | If-else controls conditional execution.
+SWITCH | Programming Logic | Multi-way decision | Switch selects execution paths.
+RECURSION | Programming | Function calling itself | Recursion solves problems by repetition.
+STACK | Data Structure | LIFO structure | Stack follows Last In First Out.
+QUEUE | Data Structure | FIFO structure | Queue follows First In First Out.
+TREE | Data Structure | Hierarchical data | Tree organizes data in nodes.
+GRAPH | Data Structure | Connected nodes | Graph represents relationships.
+ALGORITHM | Computer Science | Step-by-step solution | Algorithm solves a problem logically.
+BINARY | Computer Science | Base-2 system | Binary uses 0 and 1.
+HEXADECIMAL | Number System | Base-16 system | Hexadecimal uses digits and letters.
+OPERATINGSYSTEM | Software | Manages hardware | OS controls system resources.
+KERNEL | Operating System | Core component | Kernel manages system processes.
+THREAD | Operating System | Lightweight process | Threads enable multitasking.
+PROCESS | Operating System | Running program | A process is an executing program.
+MEMORY | Computer Science | Stores data | Memory holds instructions and data.
+CACHE | Computer Architecture | Fast memory | Cache speeds up data access.
+ENCRYPTION | Security | Protects data | Encryption secures information.
+DECRYPTION | Security | Restores data | Decryption converts encrypted data.
+FIREWALL | Security | Network protection | Firewall blocks unauthorized access.
+PROTOCOL | Networking | Communication rules | Protocol defines data exchange rules.
+HTTP | Networking | Web protocol | HTTP transfers web data.
+HTTPS | Networking | Secure protocol | HTTPS encrypts communication.
+BANDWIDTH | Networking | Data capacity | Bandwidth measures data transfer rate.
+LATENCY | Networking | Delay time | Latency is transmission delay.
+DEBUGGING | Programming | Fixing errors | Debugging removes bugs.
+TESTING | Software | Quality check | Testing ensures correctness.
+DEPLOYMENT | Software | Release process | Deployment publishes software.
+VERSIONCONTROL | Software Tool | Tracks changes | Version control manages code history.
+GITHUB | Software Tool | Code hosting | GitHub hosts repositories.
+API | Software | Interface | API enables communication between software.
+FRAMEWORK | Software | Development base | Framework simplifies development.
+LIBRARY | Software | Prewritten code | Libraries provide reusable code.
